@@ -9,7 +9,7 @@ export function renderOrders(orders) {
   const markup = orders
     .map(
       ({ customer, product, quantity, status, id }) =>
-        `<li class="order-card"><h2>${customer}</h2><p>Товар: ${product}</p><p>Кількість: ${quantity}</p><p>Статус: ${status}</p><button class="js-check-order" type="button" data-id="${id}" ${status !== 'new' ? disabled : ''}>Перевірити</button>
+        `<li class="order-card"><h2>${customer}</h2><p>Товар: ${product}</p><p>Кількість: ${quantity}</p><p>Статус: ${status}</p><button class="js-check-order" type="button" data-id="${id}" ${status !== 'new' ? 'disabled' : ''}>Перевірити</button>
 </li>`
     )
     .join('');
